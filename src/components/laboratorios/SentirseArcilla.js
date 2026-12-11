@@ -8,9 +8,15 @@ import bodypaintImg from '../../galleries/laboratorios/bodypaint.webp';
 import detalleImg from '../../galleries/laboratorios/detalle.webp';
 import ejercicioImg from '../../galleries/laboratorios/ejercicio.webp';
 import escenografiaImg from '../../galleries/laboratorios/escenografia.webp';
+import escenografia2Img from '../../galleries/laboratorios/escenografia 2.webp';
+import escenografia3Img from '../../galleries/laboratorios/escenografia 3.webp';
+import foroGrupalImg from '../../galleries/laboratorios/foro grupal.webp';
+import foroGrupal2Img from '../../galleries/laboratorios/foro grupal 2.webp';
 import jovenes1Img from '../../galleries/laboratorios/jovenes 1.webp';
 import jovenes2Img from '../../galleries/laboratorios/jovenes 2.webp';
 import jovenes3Img from '../../galleries/laboratorios/jovenes 3.webp';
+import joven4Img from '../../galleries/laboratorios/joven 4.webp';
+import jovenes7Img from '../../galleries/laboratorios/jovenes 7.webp';
 import registroImg from '../../galleries/laboratorios/registro fotográfico.webp';
 
 const SentirseArcilla = () => {
@@ -19,9 +25,15 @@ const SentirseArcilla = () => {
     detalleImg,
     ejercicioImg,
     escenografiaImg,
+    escenografia2Img,
+    escenografia3Img,
+    foroGrupalImg,
+    foroGrupal2Img,
     jovenes1Img,
     jovenes2Img,
     jovenes3Img,
+    joven4Img,
+    jovenes7Img,
     registroImg,
   ];
 

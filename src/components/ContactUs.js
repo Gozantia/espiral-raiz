@@ -1,6 +1,10 @@
 import React from 'react';
 
 export const ContactUs = () => {
+  const whatsappMessage = encodeURIComponent(
+    '¡Hola! Te hablo porque estuve visitando el sitio de Espiral Raíz Danza Experimental.'
+  );
+
   return (
     <section className='main-section contacto-section' id='contacto'>
       <h2>Contáctanos</h2>
@@ -11,7 +15,7 @@ export const ContactUs = () => {
 
       <div className='contact-actions'>
         <a
-          href='https://wa.me/573122395853'
+          href={`https://wa.me/573122395853?text=${whatsappMessage}`}
           target='_blank'
           rel='noopener noreferrer'
           className='contact-link-btn contact-whatsapp'

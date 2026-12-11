@@ -2,6 +2,8 @@ import React from 'react';
 import './App.css';
 import { Routes, Route, useLocation } from 'react-router-dom';
 import NavBar from './components/navBar';
+import BackButton from './components/BackButton';
+import Footer from './components/Footer';
 import Home from './components/home';
 import Acerca from './components/Acerca';
 import Servicios from './components/servicios';
@@ -19,6 +21,7 @@ function App() {
   return (
 <>
     <NavBar />
+    {location.pathname !== '/' && <BackButton />}
  
     <Routes location={location} key={location.pathname}>
       <Route index element={<Home />} />
@@ -34,6 +37,7 @@ function App() {
       <Route path="/aliemonos" element={<Servicios/>} />
       <Route path="/bailemos" element={<Contacto/>} />
     </Routes>
+    <Footer />
 </>
     
   );
