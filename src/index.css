@@ -694,7 +694,7 @@ iframe.videoembed {
 .floating-back-btn {
   position: fixed;
   top: 106px;
-  left: 20px;
+  right: 20px;
   z-index: 45;
   display: inline-flex;
   align-items: center;
