@@ -461,177 +461,167 @@ iframe.videoembed {
   color: #7dff7d;
 }
 
-.main-section.bullerengue-section {
-  max-width: none;
-  width: 100%;
-  box-sizing: border-box;
-  background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(./galleries/bg-section2.jpg);
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-}
-
-.main-section.bullerengue-section h2 {
-  max-width: 900px;
-}
-
-.main-section.bullerengue-section > * {
-  max-width: 1280px;
-  width: 100%;
-  margin-left: auto;
-  margin-right: auto;
-  box-sizing: border-box;
-}
-
-.bullerengue-section .video-text {
-  display: grid;
-  gap: 20px;
-  padding: 20px;
-}
-
-@media (min-width: 992px) {
-  .main-section.bullerengue-section {
-  max-width: none;
-  width: 100%;
-  box-sizing: border-box;
-  background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(./galleries/bg-section2.jpg);
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-}
-
-.main-section.bullerengue-section h2 {
-  max-width: 900px;
-}
-
-.main-section.bullerengue-section > * {
-  max-width: 1280px;
-  width: 100%;
-  margin-left: auto;
-  margin-right: auto;
-  box-sizing: border-box;
-}
-
-.bullerengue-section .video-text {
-    grid-template-columns: 1fr 1fr;
-  }
-}
-
-
-/* Sección Laboratorios */
 .main-section.laboratorios-section {
-  gap: 48px;
+  max-width: none;
+  width: 100%;
+  box-sizing: border-box;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(./galleries/bg-section2.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
-.main-section.laboratorios-section h2 {
-  max-width: 900px;
+.main-section.laboratorios-section > * {
+  max-width: 1280px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
 }
 
-.lab-subsection {
-  display: grid;
+.grid-obras.grid-laboratorios {
   grid-template-columns: 1fr;
-  gap: 32px;
-  align-items: center;
 }
 
 @media (min-width: 992px) {
-  .lab-subsection {
-    grid-template-columns: 1fr 1fr;
-    gap: 44px;
+  .grid-obras.grid-laboratorios {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
-.lab-subtitle {
-  font-size: 1.45rem;
-  line-height: 1.35;
-  margin: 0 0 18px;
+.grid-laboratorios a {
+  text-decoration: none;
+}
+
+.lab-card-item .item-grid {
+  min-height: 380px;
+  background-position: center;
+}
+
+.item-grid.lab-montana-mar {
+  background-image:
+    linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0) 65%, rgba(1, 13, 24, 0.95) 95%),
+    url(./galleries/bullerengue/de-la-montaña-al-mar-2.jpeg);
+}
+
+.lab-card-item:hover .item-grid.lab-montana-mar {
+  background-image:
+    linear-gradient(180deg, rgba(1, 13, 24, 0.25) 0%, rgba(1, 13, 24, 0.85) 90%),
+    url(./galleries/bullerengue/de-la-montaña-al-mar-2.jpeg);
+}
+
+.item-grid.lab-sentirse-arcilla {
+  background-image:
+    linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0) 65%, rgba(1, 13, 24, 0.95) 95%),
+    url(./galleries/laboratorios/bodypaint.webp);
+}
+
+.lab-card-item:hover .item-grid.lab-sentirse-arcilla {
+  background-image:
+    linear-gradient(180deg, rgba(1, 13, 24, 0.25) 0%, rgba(1, 13, 24, 0.85) 90%),
+    url(./galleries/laboratorios/bodypaint.webp);
+}
+
+.lab-card-item:hover .item-grid {
+  transform: scale(1.5) translate(-14px, 0);
+}
+
+.lab-card-heading {
+  left: 0;
+  right: 0;
+  margin: 0;
   color: #ffffff;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
+  pointer-events: none;
 }
 
-.lab-text-col p {
-  line-height: 1.7;
-  color: rgba(255, 255, 255, 0.9);
-  margin: 0 0 16px;
+.lab-card-heading .lab-full-title {
+  display: none;
+  font-size: 1.05rem;
+  line-height: 1.4;
 }
 
-.lab-text-col p:last-child {
-  margin-bottom: 0;
+.lab-card-item:hover .lab-card-heading .lab-short-title {
+  display: none;
 }
 
-.lab-media-card {
-  position: relative;
-  border-radius: 16px;
-  overflow: hidden;
-  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.65);
-  border: 1px solid rgba(255, 255, 255, 0.14);
+.lab-card-item:hover .lab-card-heading .lab-full-title {
+  display: inline;
 }
 
-.lab-media-img {
-  width: 100%;
-  height: 440px;
-  object-fit: cover;
-  display: block;
-}
-
-.lab-card-overlay {
-  position: absolute;
-  left: 16px;
-  right: 16px;
-  bottom: 16px;
-  background: rgba(0, 0, 0, 0.78);
-  backdrop-filter: blur(8px);
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  border-radius: 12px;
-  padding: 16px 20px;
-}
-
-.lab-card-tag {
-  display: inline-block;
-  font-size: 0.78rem;
-  font-weight: 600;
-  letter-spacing: 0.4px;
-  color: #ff8e66;
-  margin-bottom: 6px;
-}
-
-.lab-card-title {
-  margin: 0 0 14px;
-  font-size: 1.25rem;
-  color: #ffffff;
-}
-
-.lab-card-btn {
-  display: inline-block;
-  font-size: 0.85rem;
-  font-weight: 600;
-}
-
-.lab-credits-note {
+/* Sección Contacto directa */
+.main-section.contacto-section {
+  max-width: none;
   width: 100%;
   box-sizing: border-box;
-  padding: 28px 32px;
-  border-radius: 14px;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  text-align: center;
+  justify-items: center;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(./galleries/bg-section4.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
-.lab-credits-note h3 {
-  margin: 0 0 10px;
-  font-size: 1.35rem;
+.main-section.contacto-section > * {
+  max-width: 1280px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
 }
 
-.lab-credits-note p {
-  margin: 0 0 10px;
+.contacto-lead {
+  max-width: 640px;
+  margin: 0 auto 28px;
   color: rgba(255, 255, 255, 0.88);
-}
-
-.lab-credits-list {
-  margin: 0;
-  padding-left: 20px;
-  color: #ffffff;
   line-height: 1.6;
 }
 
-.lab-gallery-block {
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
   width: 100%;
+  max-width: 720px;
+}
+
+.contact-link-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  min-width: 240px;
+  padding: 18px 28px;
+  border-radius: 14px;
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.05rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.contact-link-btn small {
+  font-weight: 400;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.contact-link-btn:hover {
+  transform: translateY(-3px);
+}
+
+.contact-whatsapp {
+  background-color: #25d366;
+  color: #0b2615;
+  box-shadow: 0 10px 25px rgba(37, 211, 102, 0.28);
+}
+
+.contact-whatsapp small {
+  color: #0b2615;
+}
+
+.contact-email {
+  background-color: #dc3901;
+  box-shadow: 0 10px 25px rgba(220, 57, 1, 0.3);
 }

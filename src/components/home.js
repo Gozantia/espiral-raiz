@@ -5,7 +5,6 @@ import Servicios from './servicios';
 import Acerca from './Acerca';
 import ContactUs from './ContactUs';
 import Laboratorios from './Laboratorios';
-import Bullerengue from './bullerengue';
 const Home = () => {
     const [videoLoaded, setVideoLoaded] = useState(false);
     const fadeTimerRef = useRef(null);
@@ -42,7 +41,6 @@ const Home = () => {
                  <Frasesslide />
                </div>  
               <Laboratorios />
-              <Bullerengue />   
                <ObrasGrid/>
                 <Servicios />
                 <Acerca/>

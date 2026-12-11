@@ -1,63 +1,33 @@
-import React, { useRef, useState } from 'react';
-import emailjs from '@emailjs/browser';
+import React from 'react';
 
 export const ContactUs = () => {
-  const form = useRef();
-  const [ showSuccess, setShowSuccess ] = useState('hide');
-  const [ show, setShow ] = useState('hide');
-  const sendEmail = (e) => {
-    e.preventDefault();
-
-    const { user_name, user_email, message } = form.current;
-
-  if (!user_name.value || !user_email.value || !message.value) {
-    console.log('Por favor completa todos los campos');
-    setShow('show');
-    return;
-  }
-      
-    emailjs
-      .sendForm('service_hn14avs', 'template_umklm7b', form.current, {
-        publicKey: 'cQNAaNli5HJXRc1Vn',
-      })
-      .then(
-        () => {
-   
-          setShow('hide');
-          setShowSuccess('show');
-          e.target.reset();
-        },
-        (error) => {
-          console.log('FAILED...', error.text);
-        },
-      );
-  };
-
   return (
-    <section className='main-section' id="contacto">
-    <h2>Contáctanos</h2>
-    <p>Si tienes alguna duda o consulta, no dudes en escribirnos.</p>
-    <p>Te responderemos lo más pronto posible.</p>
-    <p>Recuerda que puedes seguirnos en nuestras redes sociales.</p>
-    <p>¡Gracias por tu interés!</p>
-    <div className='form-container'>
-    <form ref={form} onSubmit={sendEmail} className='contacto'>
-      <label>Nombre</label>
-      <input type="text" name="user_name" />
-      <label>Email</label>
-      <input type="email" name="user_email" />
-      <label>Mensaje</label>
-      <textarea name="message" />
-      <input type="submit" value="Enviar" />
-    </form>
-    <div className={`msj-errorform ${show}`}>
-      <span> Por favor completa todos los campos </span>
-    </div>
+    <section className='main-section contacto-section' id='contacto'>
+      <h2>Contáctanos</h2>
+      <p className='contacto-lead'>
+        Si tienes alguna duda, propuesta o consulta, escríbenos directamente por
+        WhatsApp o correo electrónico.
+      </p>
 
-    <div className={`msj-success-form ${showSuccess}`}>
-      <span> Tu mensaje ha sido enviado, intentaremos responderte vía correo lo más pronto posible </span>
-    </div>
-    </div>  
+      <div className='contact-actions'>
+        <a
+          href='https://wa.me/573122395853'
+          target='_blank'
+          rel='noopener noreferrer'
+          className='contact-link-btn contact-whatsapp'
+        >
+          <span>Escribir por WhatsApp</span>
+          <small>+57 312 2395853</small>
+        </a>
+
+        <a
+          href='mailto:enmovimiento@espiralraiz.com'
+          className='contact-link-btn contact-email'
+        >
+          <span>Enviar correo electrónico</span>
+          <small>enmovimiento@espiralraiz.com</small>
+        </a>
+      </div>
     </section>
   );
 };

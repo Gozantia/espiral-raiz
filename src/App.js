@@ -12,6 +12,8 @@ import EntreMezclas from './components/obras/EntreMezclas';
 import HabitantesInvisibles from './components/obras/HabitantesInvisibles';
 import MemoriasEnLienzo from './components/obras/MemoriasEnLienzo';
 import Amoradanza from './components/obras/Amoradanza';
+import DeLaMontanaAlMar from './components/laboratorios/DeLaMontanaAlMar';
+import SentirseArcilla from './components/laboratorios/SentirseArcilla';
 function App() {
   const location = useLocation();
   return (
@@ -27,6 +29,8 @@ function App() {
       <Route path='/obras/amoradanza' element={<Amoradanza/>}/>
       <Route path='/obras/habitantes-invisibles' element={<HabitantesInvisibles/>}/>
       <Route path='/obras/memorias-lienzo' element={<MemoriasEnLienzo/>}/>
+      <Route path='/laboratorios/de-la-montana-al-mar' element={<DeLaMontanaAlMar />} />
+      <Route path='/laboratorios/sentirse-arcilla' element={<SentirseArcilla />} />
       <Route path="/aliemonos" element={<Servicios/>} />
       <Route path="/bailemos" element={<Contacto/>} />
     </Routes>
