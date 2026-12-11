@@ -1,9 +1,11 @@
 import React from 'react';
 import foroGrupal2 from '../galleries/laboratorios/foro grupal 2.webp';
+import WaveDivider from './WaveDivider';
 
 const Servicios = () => {
     return (
         <section className='servicios' id="servicios">
+            <WaveDivider position='top' variant={2} fill='#000000' />
             <h2>Servicios</h2>
             <div className='servicios-content'>
                 <ul className='servicios-list'>
@@ -25,6 +27,7 @@ const Servicios = () => {
                     />
                 </div>
             </div>
+            <WaveDivider position='bottom' variant={3} fill='#000000' />
         </section>
     );
 };

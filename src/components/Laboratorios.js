@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import WaveDivider from './WaveDivider';
 
 const Laboratorios = () => {
   return (
@@ -33,6 +34,7 @@ const Laboratorios = () => {
           </div>
         </Link>
       </div>
+      <WaveDivider position='bottom' variant={1} fill='#000000' />
     </section>
   );
 };

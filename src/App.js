@@ -1,6 +1,7 @@
 import React from 'react';
 import './App.css';
 import { Routes, Route, useLocation } from 'react-router-dom';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import NavBar from './components/navBar';
 import BackButton from './components/BackButton';
 import Footer from './components/Footer';
@@ -38,6 +39,7 @@ function App() {
       <Route path="/bailemos" element={<Contacto/>} />
     </Routes>
     <Footer />
+    <SpeedInsights />
 </>
     
   );

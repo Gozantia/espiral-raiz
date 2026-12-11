@@ -525,16 +525,21 @@ iframe.videoembed {
 }
 
 .main-section.laboratorios-section {
+  position: relative;
+  overflow: hidden;
   max-width: none;
   width: 100%;
   box-sizing: border-box;
+  padding-bottom: 145px;
   background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(./galleries/bg-section2.jpg);
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
 
-.main-section.laboratorios-section > * {
+.main-section.laboratorios-section > :not(.wave-divider) {
+  position: relative;
+  z-index: 3;
   max-width: 1280px;
   width: 100%;
   margin-left: auto;
@@ -614,9 +619,13 @@ iframe.videoembed {
 
 /* Sección Contacto directa */
 .main-section.contacto-section {
+  position: relative;
+  overflow: hidden;
   max-width: none;
   width: 100%;
   box-sizing: border-box;
+  padding-top: 150px;
+  padding-bottom: 150px;
   text-align: center;
   justify-items: center;
   background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(./galleries/bg-section4.jpg);
@@ -625,7 +634,9 @@ iframe.videoembed {
   background-repeat: no-repeat;
 }
 
-.main-section.contacto-section > * {
+.main-section.contacto-section > :not(.wave-divider) {
+  position: relative;
+  z-index: 3;
   max-width: 1280px;
   width: 100%;
   margin-left: auto;
@@ -721,8 +732,7 @@ iframe.videoembed {
 /* Footer */
 .site-footer {
   background-color: #080808;
-  border-top: 1px solid rgba(255, 255, 255, 0.12);
-  padding: 22px 20px;
+  padding: 24px 20px;
   text-align: center;
 }
 
@@ -735,16 +745,22 @@ iframe.videoembed {
 
 /* Sección Servicios */
 .servicios {
+  position: relative;
+  overflow: hidden;
   max-width: none;
   width: 100%;
   box-sizing: border-box;
+  padding-top: 150px;
+  padding-bottom: 150px;
   background-image: linear-gradient(rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.72)), url(./galleries/amoradanza/amoradanza4.jpg);
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
 
-.servicios > * {
+.servicios > :not(.wave-divider) {
+  position: relative;
+  z-index: 3;
   max-width: 1280px;
   width: 100%;
   margin-left: auto;
@@ -816,4 +832,63 @@ iframe.videoembed {
   height: 380px;
   object-fit: cover;
   display: block;
+}
+
+
+/* Wave Dividers SVG */
+.wave-divider {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  line-height: 0;
+  pointer-events: none;
+  z-index: 2;
+  overflow: hidden;
+}
+
+.wave-divider svg {
+  display: block;
+  width: calc(100% + 2px);
+  margin-left: -1px;
+  height: 58px;
+}
+
+@media (min-width: 992px) {
+  .wave-divider svg {
+    height: 92px;
+  }
+
+  .main-section.laboratorios-section {
+    padding-bottom: 190px;
+  }
+
+  .servicios,
+  .main-section.contacto-section {
+    padding-top: 190px;
+    padding-bottom: 190px;
+  }
+}
+
+.wave-divider--top {
+  top: -1px;
+}
+
+.wave-divider--top svg {
+  transform: scaleY(-1);
+}
+
+.wave-divider--bottom {
+  bottom: -1px;
+}
+
+
+/* Línea divisoria interna (Conócenos / Integrantes) */
+.section-divider {
+  border: none;
+  height: 3px;
+  width: 120px;
+  max-width: 100%;
+  background-color: #dc3901;
+  border-radius: 9999px;
+  margin: 56px auto 48px;
 }

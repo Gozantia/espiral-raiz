@@ -2,7 +2,8 @@ import React from 'react';
 import Integrantes from '../grid-images/acerca.jpg';
 const Acerca = () => {
     return (  
-        <div className='main-section acerca' id="nosotros">
+        <section className='main-section acerca' id="nosotros">
+            <h2>Conócenos</h2>
 <div className='video-text'>
                   <div className='video-container'>
                   <iframe className='videoembed' src="https://www.youtube.com/embed/BikWzGx79eU?rel=0" width="560" height="315" allowfullscreen="allowfullscreen" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" title="Espiral Raiz"></iframe>
@@ -15,7 +16,9 @@ Incorporamos la danza etno contemporánea de diversos elementos como la danza tr
             </p>
             </div>
             
-            <h2> Integrantes</h2>
+            <hr className='section-divider' />
+
+            <h2>Integrantes</h2>
             
             <div className='integrantes-info'>
             <div>
@@ -31,7 +34,7 @@ Incorporamos la danza etno contemporánea de diversos elementos como la danza tr
             </div>
             </div>
             <img src={Integrantes} alt="Integrantes" width="580px" auto="auto"/>
-        </div>
+        </section>
         );
 }
  

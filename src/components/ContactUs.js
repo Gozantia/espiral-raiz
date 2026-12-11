@@ -1,4 +1,5 @@
 import React from 'react';
+import WaveDivider from './WaveDivider';
 
 export const ContactUs = () => {
   const whatsappMessage = encodeURIComponent(
@@ -7,6 +8,7 @@ export const ContactUs = () => {
 
   return (
     <section className='main-section contacto-section' id='contacto'>
+      <WaveDivider position='top' variant={4} fill='#000000' />
       <h2>Contáctanos</h2>
       <p className='contacto-lead'>
         Si tienes alguna duda, propuesta o consulta, escríbenos directamente por
@@ -32,6 +34,7 @@ export const ContactUs = () => {
           <small>enmovimiento@espiralraiz.com</small>
         </a>
       </div>
+      <WaveDivider position='bottom' variant={5} fill='#080808' />
     </section>
   );
 };
