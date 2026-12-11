@@ -926,3 +926,34 @@ iframe.videoembed {
   background: rgba(220, 57, 1, 0.9);
   border-color: #dc3901;
 }
+
+
+/* Botón outline canal de YouTube en Conócenos */
+.youtube-cta-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 28px;
+}
+
+.youtube-outline-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border: 1.5px solid #dc3901;
+  border-radius: 9999px;
+  padding: 10px 22px;
+  color: #ff9c7a;
+  background: rgba(220, 57, 1, 0.08);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.96rem;
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.youtube-outline-btn:hover {
+  background: #dc3901;
+  color: #ffffff;
+  border-color: #dc3901;
+  box-shadow: 0 4px 14px rgba(220, 57, 1, 0.45);
+  transform: translateY(-2px);
+}
