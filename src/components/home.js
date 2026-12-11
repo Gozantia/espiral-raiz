@@ -7,12 +7,39 @@ import ContactUs from './ContactUs';
 import Laboratorios from './Laboratorios';
 const Home = () => {
     const [videoLoaded, setVideoLoaded] = useState(false);
-    const [isMuted, setIsMuted] = useState(true);
+    const [isMuted, setIsMuted] = useState(false);
     const fadeTimerRef = useRef(null);
     const videoIframeRef = useRef(null);
+    const userMutedRef = useRef(false);
+
+    const sendPlayerCommand = (func) => {
+        const iframeWindow = videoIframeRef.current?.contentWindow;
+        if (!iframeWindow) return;
+        iframeWindow.postMessage(
+            JSON.stringify({
+                event: 'command',
+                func,
+                args: [],
+            }),
+            '*'
+        );
+    };
 
     useEffect(() => {
+        const unlockAudioOnFirstGesture = () => {
+            if (!userMutedRef.current) {
+                sendPlayerCommand('unMute');
+                sendPlayerCommand('playVideo');
+                setIsMuted(false);
+            }
+        };
+
+        window.addEventListener('pointerdown', unlockAudioOnFirstGesture, { once: true });
+        window.addEventListener('keydown', unlockAudioOnFirstGesture, { once: true });
+
         return () => {
+            window.removeEventListener('pointerdown', unlockAudioOnFirstGesture);
+            window.removeEventListener('keydown', unlockAudioOnFirstGesture);
             if (fadeTimerRef.current) {
                 clearTimeout(fadeTimerRef.current);
             }
@@ -22,32 +49,21 @@ const Home = () => {
     const handleVideoLoad = () => {
         fadeTimerRef.current = setTimeout(() => {
             setVideoLoaded(true);
+            if (!userMutedRef.current) {
+                sendPlayerCommand('unMute');
+                sendPlayerCommand('playVideo');
+            }
         }, 500);
     };
 
-    const toggleSound = () => {
-        const iframeWindow = videoIframeRef.current?.contentWindow;
-        if (!iframeWindow) return;
-
+    const toggleSound = (e) => {
+        e.stopPropagation();
         const nextMuted = !isMuted;
-        iframeWindow.postMessage(
-            JSON.stringify({
-                event: 'command',
-                func: nextMuted ? 'mute' : 'unMute',
-                args: [],
-            }),
-            '*'
-        );
+        userMutedRef.current = nextMuted;
+        sendPlayerCommand(nextMuted ? 'mute' : 'unMute');
 
         if (!nextMuted) {
-            iframeWindow.postMessage(
-                JSON.stringify({
-                    event: 'command',
-                    func: 'playVideo',
-                    args: [],
-                }),
-                '*'
-            );
+            sendPlayerCommand('playVideo');
         }
 
         setIsMuted(nextMuted);
