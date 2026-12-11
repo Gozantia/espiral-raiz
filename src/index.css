@@ -892,3 +892,37 @@ iframe.videoembed {
   border-radius: 9999px;
   margin: 56px auto 48px;
 }
+
+
+/* Botón de sonido en el Hero */
+.hero-sound-btn {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 5;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 255, 255, 0.35);
+  background: rgba(0, 0, 0, 0.62);
+  backdrop-filter: blur(8px);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+
+.hero-sound-btn:hover {
+  background: #dc3901;
+  border-color: #dc3901;
+  transform: translateY(-50%) scale(1.06);
+}
+
+.hero-sound-btn.is-unmuted {
+  background: rgba(220, 57, 1, 0.9);
+  border-color: #dc3901;
+}
