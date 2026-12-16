@@ -5,9 +5,9 @@ import logoEspiral from '../logo.png';
 
 const navLinks = [
     { to: '/#laboratorios', label: 'Laboratorios' },
-    { to: '/#nosotros', label: 'Conócenos' },
     { to: '/#portafolio', label: 'Explóranos' },
     { to: '/#servicios', label: 'Aliémonos' },
+    { to: '/#nosotros', label: 'Conócenos' },
     { to: '/#contacto', label: 'Bailemos' },
 ];
 
